@@ -1,0 +1,24 @@
+Artificial Intelligence (AI) Overview
+
+Artificial Intelligence is a field of computer science focused on building systems that can perform tasks that normally require human intelligence. These tasks include reasoning, learning, perception, and natural language understanding.
+
+Machine Learning
+Machine Learning is a subset of AI that allows systems to learn from data without being explicitly programmed. Common algorithms include linear regression, decision trees, and neural networks.
+
+Deep Learning
+Deep Learning is a subset of machine learning that uses neural networks with many layers. It is widely used in image recognition, speech processing, and natural language processing.
+
+Large Language Models
+Large Language Models (LLMs) such as GPT are trained on large text datasets and can generate human-like text. They are used in chatbots, summarization, translation, and code generation.
+
+Vector Databases
+Vector databases store embeddings of text, images, or other data types. They enable similarity search by comparing vector distances. FAISS, Chroma, and Pinecone are popular examples.
+
+Retrieval-Augmented Generation (RAG)
+RAG combines information retrieval with language models. First, relevant documents are retrieved from a database, then a language model generates an answer based on that context.
+
+FAISS
+FAISS (Facebook AI Similarity Search) is a library for efficient similarity search and clustering of dense vectors. It is commonly used in RAG pipelines for fast nearest neighbor search.
+
+Embeddings
+Embeddings are numerical representations of text. They capture semantic meaning so that similar texts have closer vector representations in high-dimensional space.
